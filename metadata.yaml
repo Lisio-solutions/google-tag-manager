@@ -15,5 +15,7 @@
 homepage: "https://lisio.fr"
 documentation: "https://lisio.fr/upload/pdf/LISIO-Procedure_installation.pdf"
 versions:
+  - sha : f0ac0e4f0f7988df241c3774118edbe83e591f96
+    changeNotes: Change display Name
   - sha: 180af91431c19c5cb7b56bc93238f90b6298aed8
     changeNotes: Initial Version
